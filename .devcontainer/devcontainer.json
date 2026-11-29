@@ -2,6 +2,7 @@
   // Ambiente de desenvolvimento do Gestão à Vista.
   // O VS Code abre o projeto DENTRO deste contêiner, com todas as ferramentas.
   "name": "gestao-vista",
+  "containerEnv": { "UV_PROJECT_ENVIRONMENT": "/home/vscode/.venvs/gestao-backend" },
 
   // Imagem base: Dockerfile ao lado (Debian + Python 3.12, com uma correção no apt)
   "build": { "dockerfile": "Dockerfile" },
